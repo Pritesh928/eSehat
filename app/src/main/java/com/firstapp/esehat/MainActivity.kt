@@ -294,7 +294,7 @@ class MainActivity : AppCompatActivity() {
         tvMedicationsLeft.text =
             if (pending == 0) {
 
-                "All done for today! Great job 🎉"
+                "All done for today! Great job."
 
             } else {
 
