@@ -189,13 +189,12 @@
                             android:layout_height="match_parent"
                             android:orientation="horizontal"
                             android:gravity="center_vertical"
-                            android:paddingStart="16dp">
+                            android:paddingStart="25dp">
 
                             <ImageView
                                 android:layout_width="35dp"
                                 android:layout_height="35dp"
                                 android:src="@drawable/consult"
-
                                 android:layout_marginEnd="10dp"/>
 
                             <TextView
@@ -226,7 +225,7 @@
                             android:layout_height="match_parent"
                             android:orientation="horizontal"
                             android:gravity="center_vertical"
-                            android:paddingStart="16dp">
+                            android:paddingStart="25dp">
 
                             <ImageView
                                 android:layout_width="35dp"
