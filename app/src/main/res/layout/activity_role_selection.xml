@@ -5,7 +5,6 @@
     android:layout_height="match_parent"
     android:background="#FFFFFF">
 
-    <!-- Small brand row -->
     <LinearLayout
         android:id="@+id/brand_row"
         android:layout_width="match_parent"
@@ -19,14 +18,12 @@
         android:paddingEnd="20dp"
         android:paddingBottom="8dp">
 
-        <!-- Logo -->
         <ImageView
             android:layout_width="40dp"
             android:layout_height="40dp"
             android:layout_marginEnd="8dp"
             android:src="@drawable/baymax" />
 
-        <!-- App name -->
         <TextView
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -37,7 +34,6 @@
             android:textSize="18sp"
             android:textStyle="bold" />
 
-        <!-- Language selector -->
         <LinearLayout
             android:id="@+id/languageSelector"
             android:layout_width="wrap_content"
@@ -69,7 +65,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="5dp"
-                android:text="©️"
+                android:text=""
                 android:textColor="#777777"
                 android:textSize="18sp" />
 
@@ -113,7 +109,6 @@
                 android:textColor="#888888"
                 android:gravity="center"/>
 
-            <!-- Row 1: Doctor / Patient -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -145,7 +140,7 @@
                             android:layout_alignParentEnd="true"
                             android:clickable="false"
                             android:focusable="false"
-                            android:button="@android:drawable/btn_radio"/>
+                            android:button="@android:drawable/btn_radio" />
 
                         <ImageView
                             android:id="@+id/icon_doctor"
@@ -171,7 +166,7 @@
                             android:layout_height="wrap_content"
                             android:layout_below="@id/icon_doctor"
                             android:layout_marginTop="32dp"
-                            android:text="Review patients, consults &amp; prescriptions"
+                            android:text="Review patients, consults &amp; provide prescriptions"
                             android:textSize="11sp"
                             android:textColor="#888888"/>
 
@@ -229,7 +224,7 @@
                             android:layout_height="wrap_content"
                             android:layout_below="@id/icon_patient"
                             android:layout_marginTop="32dp"
-                            android:text="Track meds, book consults &amp; ask Baymax"
+                            android:text="Track meds, book consults &amp; get health tips"
                             android:textSize="11sp"
                             android:textColor="#888888"/>
 
@@ -238,7 +233,6 @@
 
             </LinearLayout>
 
-            <!-- Row 2: Admin / ASHA Worker -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -365,7 +359,6 @@
         </LinearLayout>
     </ScrollView>
 
-    <!-- Continue button, pinned to bottom -->
     <androidx.cardview.widget.CardView
         android:id="@+id/continueBtnCard"
         android:layout_width="match_parent"
