@@ -246,8 +246,6 @@ class BaymaxAI : AppCompatActivity() {
             }
     }
 
-    // ---------------- Chat bubbles ----------------
-
     private fun addUserBubble(text: String) {
         val row = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
@@ -302,7 +300,6 @@ class BaymaxAI : AppCompatActivity() {
         scrollToBottom()
     }
 
-    /** Adds an animated "Baymax is typing…" bubble and returns its row so it can be removed later. */
     private fun addTypingBubble(): View {
         val row = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL

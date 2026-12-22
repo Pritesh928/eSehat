@@ -9,11 +9,7 @@ data class ChatMessage(val sender: String, val text: String, val createdAt: Long
 data class ConversationSummary(val id: Long, val title: String, val updatedAt: Long)
 data class ConversationState(val facts: String, val started: Boolean)
 
-/**
- * Local, on-device chat history. No server involved — this is separate from
- * the backend's own "facts" triage state, though we persist that here too
- * (per conversation) so resuming a chat also resumes its triage context.
- */
+
 class ChatHistoryDbHelper(context: Context) :
     SQLiteOpenHelper(context, DB_NAME, null, DB_VERSION) {
 

@@ -26,7 +26,6 @@ class DoctorDashboard : AppCompatActivity() {
     private lateinit var llAppointmentList: LinearLayout
     private lateinit var tvEmptyState: TextView
 
-    // Dummy data — replace with real appointments once you have a backend/DB for this.
     private val appointments = mutableListOf(
         Appointment(1, "Ravi Kumar", "10:30 AM", "Fever & body ache"),
         Appointment(2, "Sita Devi", "11:15 AM", "Follow-up: Diabetes"),
@@ -51,13 +50,10 @@ class DoctorDashboard : AppCompatActivity() {
     }
 
     private fun setupQuickActions() {
-        // Existing screen — reused as-is.
         findViewById<androidx.cardview.widget.CardView>(R.id.action_start_consult).setOnClickListener {
             startActivity(Intent(this, VideoConsult::class.java))
         }
 
-        // NOTE: these three activities don't exist yet in your project — create them
-        // (even as empty placeholder Activities) or these clicks will crash until you do.
         findViewById<androidx.cardview.widget.CardView>(R.id.action_write_prescription).setOnClickListener {
             startActivity(Intent(this, PrescriptionActivity::class.java))
         }
@@ -82,8 +78,6 @@ class DoctorDashboard : AppCompatActivity() {
             startActivity(Intent(this, PatientsRecordsActivity::class.java))
         }
         findViewById<ImageButton>(R.id.nav_profile).setOnClickListener {
-            // Reusing the existing patient Profilepage — split this into a dedicated
-            // DoctorProfile screen later if doctors need different settings.
             startActivity(Intent(this, Profilepage::class.java))
         }
     }
@@ -186,8 +180,6 @@ class DoctorDashboard : AppCompatActivity() {
         }
 
         val btnView = makeActionButton("View", "#0C1320") {
-            // NOTE: PatientDetailsActivity doesn't exist yet — create it, passing the
-            // patient name (and ideally a real patient ID once you have one).
             val intent = Intent(this, PatientDetailsActivity::class.java)
             intent.putExtra("patientName", appt.patientName)
             startActivity(intent)
