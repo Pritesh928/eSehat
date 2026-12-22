@@ -17,7 +17,6 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <!-- Header -->
             <RelativeLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -67,7 +66,6 @@
                 android:layout_marginEnd="16dp"
                 android:orientation="vertical">
 
-                <!-- Quick actions: 2x2 grid -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -270,7 +268,7 @@
         </LinearLayout>
     </ScrollView>
 
-    <!-- Bottom Navigation -->
+<!--    bottom navigation-->
     <LinearLayout
         android:id="@+id/bottom_navigation"
         android:layout_width="match_parent"

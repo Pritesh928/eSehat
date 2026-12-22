@@ -31,7 +31,7 @@
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Good internet? Go with Video. On mobile data or weak signal? Audio call is more reliable."
+        android:text="Good internet? Go with video. On mobile data or weak signal? Audio call is more reliable."
         android:textColor="#AAAAAA"
         android:textSize="12sp"
         android:background="@color/white"

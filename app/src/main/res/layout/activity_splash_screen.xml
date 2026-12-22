@@ -22,6 +22,7 @@
         app:layout_constraintVertical_bias="0.165" />
 
     <TextView
+        android:id="@+id/nameof"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:fontFamily="sans-serif-smallcaps"
@@ -32,10 +33,20 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/baymax"
-        app:layout_constraintVertical_bias="0.05"
+        app:layout_constraintVertical_bias="0.05" />
 
-
-        />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-black"
+        android:text="Your health is our responsibility...."
+        android:textColor="#1D2456"
+        android:textSize="16dp"
+        app:layout_constraintBottom_toTopOf="@+id/progbar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/nameof"
+        app:layout_constraintVertical_bias="0.02" />
 
     <ProgressBar
         android:id="@+id/progbar"

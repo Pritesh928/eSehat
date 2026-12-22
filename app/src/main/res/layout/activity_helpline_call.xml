@@ -4,7 +4,6 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <!-- ============ Contact list (shown first) ============ -->
     <LinearLayout
         android:id="@+id/contactListView"
         android:layout_width="match_parent"
@@ -104,8 +103,6 @@
 
     </LinearLayout>
 
-
-    <!-- ============ Call screen (hidden until contact tapped) ============ -->
     <RelativeLayout
         android:id="@+id/callScreenView"
         android:layout_width="match_parent"
